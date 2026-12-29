@@ -1,0 +1,5 @@
+{
+  "name": "Local Warfare Re: Portable",
+  "description": "Browser-based 3D tactical first-person shooter migrated from the imported Unity Android APK, featuring DeathMatch against AI bots, Zombie Survival waves, weapon loadouts, and three arenas.",
+  "requestFramePermissions": []
+}
